@@ -1,0 +1,73 @@
+{
+  "header": {
+    "logo": "Diyora",
+    "home": "Bosh sahifa",
+    "projects": "Loyihalarim",
+    "contact": "Bog'lanish"
+  },
+  "about": {
+    "smallTitle": "Men haqimda",
+    "title": "Frontend Dasturchi",
+    "description1": "Men Diyora",
+    "description2": "Men Navoiy viloyatida tug'ilganman. Bugungi kunda Samarqand Davlat Universiteti, Sun'iy intellekt va raqamli texnologiyalar fakulteti, Amaliy matematika yo'nalishi 1-kurs talabasiman.Hozirda dasturlash va web dasturlash kurslarida qatnashib, C++, HTML, CSS, React va JavaScript dasturlash tillarini o‘rganmoqdaman. Kelajakda zamonaviy va foydali web ilovalar yaratishni maqsad qilganman.",
+    "skills": {
+      "react": "HTML",
+      "laravel": "CSS",
+      "tailwind": "JavaScript",
+      "javascript": "C++",
+      "php": "Web Dasturlash"
+    }
+  },
+  "footer": {
+    "logo": "Diyora",
+    "description": "Frontend dasturlash va zamonaviy web texnologiyalarni o‘rganayotgan talaba.",
+    "home": "Bosh sahifa",
+    "projects": "Loyihalarim",
+    "contact": "Bog'lanish",
+    "copyright": "© 2026 Diyora. Barcha huquqlar himoyalangan."
+  },
+  "hero": {
+    "smallTitle": "Salom, men",
+    "name": "Diyora",
+    "job": "Frontend Dasturchi",
+    "description": "Men Samarqand Davlat Universiteti (SamDU), Sun'iy intellekt va raqamli texnologiyalar fakulteti talabasiman. Hozirda dasturlash va web dasturlash kurslariga qatnashib, C++, HTML, CSS, React va JavaScript dasturlash tillarini o‘rganayapman.",
+    "projectsButton": "Loyihalarni Ko'rish",
+    "contactButton": "Bog'lanish"
+  },
+  "notFound": {
+    "title": "Sahifa Topilmadi",
+    "description": "Kechirasiz, siz qidirayotgan sahifa mavjud emas yoki ko‘chirilgan.",
+    "button": "Bosh Sahifaga Qaytish"
+  },
+  "contact": {
+    "smallTitle": "Bog'lanish",
+    "title": "Men Bilan Bog'laning",
+    "description": "Agar sizda loyiha g‘oyasi yoki hamkorlik taklifi bo‘lsa, men bilan bog‘lanishingiz mumkin.",
+    "infoTitle": "Bog'lanish Ma'lumotlari",
+    "email": "Email",
+    "phone": "Telefon",
+    "location": "Manzil",
+    "form": {
+      "name": "Ismingiz",
+      "namePlaceholder": "Ismingizni kiriting",
+      "email": "Emailingiz",
+      "emailPlaceholder": "Emailingizni kiriting",
+      "message": "Xabar",
+      "messagePlaceholder": "Xabaringizni yozing...",
+      "button": "Xabar Yuborish"
+    }
+  },
+  "projects": {
+    "smallTitle": "Mening Maqsadlarim",
+    "title": "O‘rganayotgan Texnologiyalar",
+    "description": "Hozirda web dasturlash va frontend texnologiyalarini o‘rganib, o‘z ustimda ishlamoqdaman.",
+    "viewButton": "Ko‘rish"
+  },
+  "projectDetails": {
+    "smallTitle": "Ma'lumot",
+    "liveDemo": "Ko‘rish",
+    "notFoundTitle": "Ma'lumot Topilmadi",
+    "notFoundDescription": "Siz qidirayotgan ma'lumot mavjud emas.",
+    "backButton": "Orqaga Qaytish"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "header": {
+    "logo": "Diyora",
+    "home": "Home",
+    "projects": "My Projects",
+    "contact": "Contact"
+  },
+  "about": {
+    "smallTitle": "About Me",
+    "title": "Frontend Developer",
+    "description1": "I am Diyora",
+    "description2": "I was born in Navoi region. Currently, I am a first-year student in the Applied Mathematics department at the Faculty of Artificial Intelligence and Digital Technologies of Samarkand State University. I am attending programming and web development courses and learning C++, HTML, CSS, React, and JavaScript. My goal is to create modern and useful web applications in the future.",
+    "skills": {
+      "react": "HTML",
+      "laravel": "CSS",
+      "tailwind": "JavaScript",
+      "javascript": "C++",
+      "php": "Web Development"
+    }
+  },
+  "footer": {
+    "logo": "Diyora",
+    "description": "A student learning frontend development and modern web technologies.",
+    "home": "Home",
+    "projects": "My Projects",
+    "contact": "Contact",
+    "copyright": "© 2026 Diyora. All rights reserved."
+  },
+  "hero": {
+    "smallTitle": "Hello, I am",
+    "name": "Diyora",
+    "job": "Frontend Developer",
+    "description": "I am a student at Samarkand State University (SamDU), Faculty of Artificial Intelligence and Digital Technologies. Currently, I am attending programming and web development courses and learning C++, HTML, CSS, React, and JavaScript.",
+    "projectsButton": "View Projects",
+    "contactButton": "Contact Me"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Sorry, the page you are looking for does not exist or has been moved.",
+    "button": "Back to Home"
+  },
+  "contact": {
+    "smallTitle": "Contact",
+    "title": "Get In Touch",
+    "description": "If you have a project idea or would like to collaborate, feel free to contact me.",
+    "infoTitle": "Contact Information",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Your Email",
+      "emailPlaceholder": "Enter your email",
+      "message": "Message",
+      "messagePlaceholder": "Write your message...",
+      "button": "Send Message"
+    }
+  },
+  "projects": {
+    "smallTitle": "My Goals",
+    "title": "Technologies I Am Learning",
+    "description": "Currently learning web development and frontend technologies while improving my skills.",
+    "viewButton": "View"
+  },
+  "projectDetails": {
+    "smallTitle": "Information",
+    "liveDemo": "View",
+    "notFoundTitle": "Information Not Found",
+    "notFoundDescription": "The information you are looking for does not exist.",
+    "backButton": "Go Back"
+  }
+}
